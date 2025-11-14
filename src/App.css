@@ -1,0 +1,17 @@
+body {
+    font-family: Inter, system-ui, Arial, Helvetica;
+    margin: 0;
+    background: #f6f8fb
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer
+}
+
+.btn.primary {
+    background: linear-gradient(90deg, #1a73e8, #4f9cf9);
+    color: #fff
+}
